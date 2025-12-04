@@ -1,0 +1,16 @@
+Why eval() is needed
+- because were not training the unit
+Why we normalize with specific means and standard deviations
+- i dont know this
+Why warm up is needed before timing
+- i assume we want the model real output from teh model instead cold
+start but also ebcause we want to see the latency from when the model is
+placed on device?
+Why ONNX needs a dummy input and dynamic axes
+- it need dummy input to trace the models strcuture and operations
+during conversion while dynamic axesare used to specify the certain dimensions
+like size or sequence idk help me under
+Why preprocessing for PyTorch and ONNX must be identical
+- i dont know
+Why it is a big deal that ONNX Runtime and PyTorch agree on the class
+-  i dont know is it because we want compatilbity on a edge device or whatever device it goes on?
